@@ -30,5 +30,6 @@ build/
 *.log
 
 # Sensitive
+.env
 .env*.local
 application-local.properties
