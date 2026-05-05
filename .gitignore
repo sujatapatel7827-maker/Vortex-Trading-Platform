@@ -1,0 +1,34 @@
+# Root level ignores
+.idea/
+.vscode/
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Frontend (Node/Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Backend (Java/Maven)
+backend/target/
+backend/out/
+backend/*.log
+backend/release.properties
+backend/bundle.properties
+
+# General Build/Temp
+node_modules/
+target/
+.next/
+dist/
+build/
+*.log
+
+# Sensitive
+.env*.local
+application-local.properties
